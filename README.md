@@ -142,6 +142,8 @@ closed_image = cv2.morphologyEx(image, cv2.MORPH_CLOSE, kernel)
 <img width="546" height="525" alt="image" src="https://github.com/user-attachments/assets/999671f7-4314-4b98-a3bc-ec5df8bec13f" />
 
 <img width="585" height="527" alt="image" src="https://github.com/user-attachments/assets/9636fa1c-6ece-451d-810e-f2f90563c955" />
+<img width="503" height="510" alt="image" src="https://github.com/user-attachments/assets/a52006d4-b694-4302-b579-7d1cc64c3b33" />
+
 
 ## Result
 
